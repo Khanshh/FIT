@@ -1,0 +1,19 @@
+2026-01-27 15:18:43,453 - utils.helpers - INFO - Running scenario: config/scenarios/high_occupancy.json
+2026-01-27 15:18:43,453 - utils.helpers - INFO - Applied scenario overrides
+2026-01-27 15:18:43,453 - utils.helpers - INFO - Initialized IDF Generator for scenario: High_Occupancy
+2026-01-27 15:18:43,453 - utils.helpers - INFO - Generating IDF file: /home/khanshhh/Documents/Code/Research AI/EEiB-Demo/outputs/idf/High_Occupancy.idf
+2026-01-27 15:18:43,454 - utils.helpers - INFO - IDF file generated successfully: /home/khanshhh/Documents/Code/Research AI/EEiB-Demo/outputs/idf/High_Occupancy.idf
+2026-01-27 15:18:43,455 - utils.helpers - INFO - EnergyPlus executable: /usr/local/bin/energyplus
+2026-01-27 15:18:43,455 - utils.helpers - INFO - Running simulation for: /home/khanshhh/Documents/Code/Research AI/EEiB-Demo/outputs/idf/High_Occupancy.idf
+2026-01-27 15:18:43,455 - utils.helpers - INFO - Weather file: /home/khanshhh/Documents/Code/Research AI/EEiB-Demo/data/weather/hanoi.epw
+2026-01-27 15:18:43,455 - utils.helpers - INFO - Output directory: /home/khanshhh/Documents/Code/Research AI/EEiB-Demo/outputs/results/High_Occupancy
+2026-01-27 15:18:43,455 - utils.helpers - INFO - HVACTemplate found. Running ExpandObjects...
+2026-01-27 15:18:43,479 - utils.helpers - INFO - IDF expanded successfully.
+2026-01-27 15:18:43,479 - utils.helpers - INFO - Command: /usr/local/bin/energyplus -w /home/khanshhh/Documents/Code/Research AI/EEiB-Demo/data/weather/hanoi.epw -d /home/khanshhh/Documents/Code/Research AI/EEiB-Demo/outputs/results/High_Occupancy /home/khanshhh/Documents/Code/Research AI/EEiB-Demo/outputs/results/High_Occupancy/expanded.idf
+2026-01-27 15:18:44,250 - utils.helpers - INFO - Simulation completed successfully
+2026-01-27 15:18:44,250 - utils.helpers - INFO - Running ReadVarsESO to generate CSV...
+2026-01-27 15:18:44,340 - utils.helpers - WARNING - ReadVarsESO did not produce in.csv.
+2026-01-27 15:18:44,341 - utils.helpers - WARNING - Simulation completed with errors. Check .err file.
+2026-01-27 15:18:44,341 - utils.helpers - INFO - Generating report...
+2026-01-27 15:18:44,341 - utils.helpers - INFO - Parsing CSV: /home/khanshhh/Documents/Code/Research AI/EEiB-Demo/outputs/results/High_Occupancy/eplusout.csv
+2026-01-27 15:18:44,643 - utils.helpers - INFO - Report generated: /home/khanshhh/Documents/Code/Research AI/EEiB-Demo/outputs/results/High_Occupancy/report.json

@@ -1,0 +1,17 @@
+{
+  "scenario_name": "Scheduled_Scenario",
+  "metrics": {
+    "total_cooling_energy_kwh": 23725.74505997881,
+    "peak_cooling_power_kw": 56.1342589858479,
+    "total_heating_energy_kwh": 1305.5538998605457,
+    "peak_heating_power_kw": 29.39762697024418,
+    "total_energy_kwh": 25031.298959839354,
+    "avg_temperature_c": 21.68658002337744,
+    "min_temperature_c": 19.99999999999952,
+    "max_temperature_c": 22.000000000000387,
+    "avg_humidity_pct": 57.55778374286209,
+    "min_humidity_pct": 54.10544144634237,
+    "max_humidity_pct": 100.0
+  },
+  "plots_dir": "/home/khanshhh/Documents/Code/Research AI/EEiB-Demo/outputs/results/Scheduled_Scenario/plots"
+}
